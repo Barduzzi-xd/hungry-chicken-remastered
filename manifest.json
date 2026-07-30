@@ -1,0 +1,17 @@
+{
+  "name": "Hungry Chicken Remastered",
+  "short_name": "Hungry Chicken",
+  "description": "A tribute to the original Hungry Chicken game by Lolz Studios",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#2d1b0e",
+  "icons": [
+    {
+      "src": "res/misc/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
